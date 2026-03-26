@@ -1,0 +1,11 @@
+// WiFi
+const char* ssid            = "your_ssid";
+const char* WiFi_password   = "your_wifi_password";
+
+// MQTT
+const char* mqttServer      = "192.168.1.1";
+const int mqttPort          = 1883;
+const char* mqtt_user       = "";
+const char* mqtt_password   = "";
+const char* mqtt_ClientName = "ESP32Client_your_project";
+const char* topic_root      = "esp/your/topic";
